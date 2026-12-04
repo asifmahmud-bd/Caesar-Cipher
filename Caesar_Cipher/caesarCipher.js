@@ -1,3 +1,7 @@
+// FR007	Caesar Cipher Implementation
+// Caesar Cipher encryption program that: takes a phrase and a shift number from process.argv, 
+// applies the shift (both positive and negative), and outputs the encrypted text.	
+
 const alphabet = "abcdefghijklmnopqrstuvwxyz";
 
 //Store the encrypted message
